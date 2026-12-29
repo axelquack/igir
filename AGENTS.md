@@ -1,3 +1,11 @@
+## Role
+
+### Routing
+
+- **Grok Build (cloud agents):** pure repo work needing no LAN access, delivered as a PR (`exec:grok-build`).
+- **Herdr on `haumea`:** anything touching hosts, VMs, Home Assistant, NAS, or LAN-only services (the owning Herdr space (`exec:herdr-<space>`)).
+- **Shared rulebook:** [`grok-bot-stack/docs/agent-rules.md`](https://github.com/axelquack/grok-bot-stack/blob/master/docs/agent-rules.md) (hard limits mirrored in `.grok/config.toml`).
+
 ## Documentation, commit & push
 
 Standing rule from Axel (2026-11-12), for every Grok bot and herdr agent working in this repo:
